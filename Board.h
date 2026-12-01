@@ -1,6 +1,6 @@
+#pragma once
 #include <iostream>
 #include <vector>
-#pragma once
 
 /*
  * Create a cell struct for our cell grid.
@@ -19,9 +19,9 @@ class Board {
 	private:
 	int rows;
 	int cols;
+	std::vector<std::vector<Cell>> grid = {};
 
 	public:
-	std::vector<vector<Cell>> grid = {};
 	Board(int rows, int cols);
 };
 
